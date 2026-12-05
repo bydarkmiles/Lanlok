@@ -32,7 +32,8 @@ window.CATEGORIES = [
   {"id":"tax","name":"Налоги и штрафы","icon":"§"},
   {"id":"treasury","name":"Казна","icon":"▣"},
   {"id":"status","name":"Статусы","icon":"★"},
-  {"id":"admin","name":"Админ-команды","icon":"⚙"}
+  {"id":"admin","name":"Админ-команды","icon":"⚙"},
+  {"id":"sec_mxa9chyngnv","name":"Ивент"}
 ];
 
 window.COMMANDS = [
@@ -121,5 +122,12 @@ window.COMMANDS = [
   {"cat":"admin","name":"cmd","aliases":["say","msg"],"usage":"cmd команда  |  say текст  |  msg ник текст","example":"cmd sit","desc":"Заставляет бота говорить то, что напишет админ.","admin":true},
   {"cat":"admin","name":"за мной","aliases":["иди за мной","follow"],"usage":"за мной","desc":"Бот идёт следом за админом.","admin":true},
   {"cat":"admin","name":"стой","aliases":["остановись","не следуй","followstop"],"usage":"стой","desc":"Останавливает бота.","admin":true},
-  {"cat":"admin","name":"глобал","aliases":["global"],"usage":"глобал Включить/Выключить","example":"глобал выкл","desc":"Включает или выключает ответы бота на команды в глобальном чате.","admin":true}
+  {"cat":"admin","name":"глобал","aliases":["global"],"usage":"глобал Включить/Выключить","example":"глобал выкл","desc":"Включает или выключает ответы бота на команды в глобальном чате.","admin":true},
+  /* ---------- Ивент ---------- */
+  {"cat":"sec_mxa9chyngnv","name":"Ивент","aliases":["event"],"usage":"Ивент","desc":"Узнать команды ивента, баланс и сколько осталось до конца."},
+  {"cat":"sec_mxa9chyngnv","name":"Ивент_магазин","aliases":["eventshop"],"usage":"Ивент_магазин","desc":"Магазин ивента."},
+  {"cat":"sec_mxa9chyngnv","name":"Задания","aliases":["quests"],"usage":"задания","desc":"Задания для получения снежинок."},
+  {"cat":"sec_mxa9chyngnv","name":"Снежинки","aliases":["snowf"],"usage":"Снежинки","desc":"Узнать баланс снежинок."},
+  {"cat":"sec_mxa9chyngnv","name":"Снежинки_купить","aliases":["sbuy"],"usage":"Снежинки_купить","desc":"Купить снежинки за амики."},
+  {"cat":"sec_mxa9chyngnv","name":"Ивент_купить","aliases":["eventbuy"],"usage":"Ивент_купить","desc":"Купить предмет из магазина Lanlok'a"}
 ];
